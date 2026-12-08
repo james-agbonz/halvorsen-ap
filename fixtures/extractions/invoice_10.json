@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Summit Office Solutions",
+  "vendor_ein": "74-3450066",
+  "invoice_number": "SO-5601",
+  "invoice_date": "2026-11-06",
+  "po_number": "PO-26-0199",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "TON-HP",
+      "description": "Toner cartridge HP-58X",
+      "quantity": 1,
+      "unit_price": 145.0,
+      "amount": 145.0
+    }
+  ],
+  "subtotal": 145.0,
+  "tax": 11.96,
+  "total": 156.96,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

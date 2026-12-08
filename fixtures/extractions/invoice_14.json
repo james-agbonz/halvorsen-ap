@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Ridgeline Steel and Fasteners, Inc.",
+  "vendor_ein": "25-1340011",
+  "invoice_number": "RS-88240",
+  "invoice_date": "2026-11-03",
+  "po_number": "PO-26-0101",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "STL-10",
+      "description": "Steel bar 10mm x 6m",
+      "quantity": 250,
+      "unit_price": 12.2,
+      "amount": 3050.0
+    }
+  ],
+  "subtotal": 3050.0,
+  "tax": 251.63,
+  "total": 3301.63,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

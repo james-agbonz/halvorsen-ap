@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Plains Freight Lines, Inc.",
+  "vendor_ein": "73-5780033",
+  "invoice_number": "PL-1450",
+  "invoice_date": "2026-10-30",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": null,
+      "description": "LTL freight Dallas to Oklahoma City, BOL 88412",
+      "quantity": 1,
+      "unit_price": 1240.0,
+      "amount": 1240.0
+    }
+  ],
+  "subtotal": 1240.0,
+  "tax": 102.3,
+  "total": 1342.3,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

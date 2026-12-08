@@ -1,0 +1,30 @@
+{
+  "vendor_name": "Summit Office Solutions",
+  "vendor_ein": "74-3450066",
+  "invoice_number": "SO-5527",
+  "invoice_date": "2026-11-05",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "TON-HP",
+      "description": "Toner cartridge HP-58X",
+      "quantity": 3,
+      "unit_price": 147.0,
+      "amount": 441.0
+    },
+    {
+      "sku": "PPR-CS",
+      "description": "Copy paper (case of 5 reams)",
+      "quantity": 10,
+      "unit_price": 38.0,
+      "amount": 380.0
+    }
+  ],
+  "subtotal": 821.0,
+  "tax": 67.73,
+  "total": 888.73,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

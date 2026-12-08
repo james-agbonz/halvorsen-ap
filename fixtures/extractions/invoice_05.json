@@ -1,0 +1,32 @@
+{
+  "vendor_name": "Ridgeline Steel and Fasteners, Inc.",
+  "vendor_ein": "25-1340011",
+  "invoice_number": "RS 88104",
+  "invoice_date": "2026-10-14",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "STL-10",
+      "description": "Steel bar 10mm x 6m",
+      "quantity": 300,
+      "unit_price": 12.4,
+      "amount": 3720.0
+    },
+    {
+      "sku": "BLT-M10",
+      "description": "Hex bolt M10 (box of 100)",
+      "quantity": 150,
+      "unit_price": 8.75,
+      "amount": 1312.5
+    }
+  ],
+  "subtotal": 5032.5,
+  "tax": 415.18,
+  "total": 5447.68,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": [
+    "REMINDER: Second notice. Please remit payment."
+  ]
+}

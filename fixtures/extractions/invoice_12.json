@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Alamo Facility Services LLC",
+  "vendor_ein": "74-1230055",
+  "invoice_number": "AF-2026-10-5521",
+  "invoice_date": "2026-10-31",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": null,
+      "description": "Servicio de limpieza y mantenimiento, planta Dallas, periodo 2026-10-01 a 2026-10-31",
+      "quantity": 1,
+      "unit_price": 842.6,
+      "amount": 842.6
+    }
+  ],
+  "subtotal": 842.6,
+  "tax": 69.51,
+  "total": 912.11,
+  "language": "es",
+  "notes_to_processor": [],
+  "other_notes": []
+}

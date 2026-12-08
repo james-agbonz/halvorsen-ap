@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Granite & Pine Packaging",
+  "vendor_ein": "62-7890099",
+  "invoice_number": null,
+  "invoice_date": "2026-11-06",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "CRT-1824",
+      "description": "Corrugated carton 18x24",
+      "quantity": 500,
+      "unit_price": 1.85,
+      "amount": 925.0
+    }
+  ],
+  "subtotal": 925.0,
+  "tax": 76.31,
+  "total": 1001.31,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

@@ -1,0 +1,23 @@
+{
+  "vendor_name": "TechNova Software Inc.",
+  "vendor_ein": "74-6780088",
+  "invoice_number": "TN-2026-1187",
+  "invoice_date": "2026-11-01",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "LIC-ANN",
+      "description": "Platform licence, annual (Nov 2026 - Oct 2027), 12 seats",
+      "quantity": 1,
+      "unit_price": 2400.0,
+      "amount": 2400.0
+    }
+  ],
+  "subtotal": 2400.0,
+  "tax": 198.0,
+  "total": 2498.0,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

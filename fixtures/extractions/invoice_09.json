@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Lakeshore Electric Supply Co.",
+  "vendor_ein": "34-2120022",
+  "invoice_number": "LE-30455",
+  "invoice_date": "2026-11-03",
+  "po_number": "PO-26-0107",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "CND-100",
+      "description": "Conduit 100m roll",
+      "quantity": 20,
+      "unit_price": 41.8,
+      "amount": 836.0
+    }
+  ],
+  "subtotal": 836.0,
+  "tax": 68.97,
+  "total": 904.97,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

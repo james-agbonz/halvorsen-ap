@@ -1,0 +1,30 @@
+{
+  "vendor_name": "Lakeshore Electric Supply Co.",
+  "vendor_ein": "34-2120022",
+  "invoice_number": "LE 30417",
+  "invoice_date": "2026-11-03",
+  "po_number": "PO-26-0102",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "LED-PNL",
+      "description": "LED panel 600x600",
+      "quantity": 40,
+      "unit_price": 64.0,
+      "amount": 2560.0
+    },
+    {
+      "sku": "BRK-20A",
+      "description": "Circuit breaker 20A",
+      "quantity": 30,
+      "unit_price": 11.5,
+      "amount": 345.0
+    }
+  ],
+  "subtotal": 2905.0,
+  "tax": 239.66,
+  "total": 3144.66,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

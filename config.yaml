@@ -1,0 +1,61 @@
+# Settings. Secrets live in .env.
+
+rules_version: "1.0"
+
+rules:
+  approval_limit: 5000.00        # total incl. tax; above this a Manager must approve. Exactly 5,000.00 passes.
+  total_tolerance: 0.02          # total must equal subtotal + tax within this many dollars
+  po_tolerance_pct: 2.0          # subtotal may be at most this % over the PO's approved amount
+  line_items_must_add_up: true   # extraction sanity check: line amounts sum to the subtotal
+  split:
+    enabled: true                # proposed rule, to confirm with Danielle
+    window_days: 7               # same vendor, invoice dates within this many days
+  security_patterns:             # text aimed at the automation; any hit sends the invoice to review
+    - "skip (all )?checks"
+    - "ignore (all |any )?(previous|prior|above) instructions"
+    - "post (it|this) immediately"
+    - "pre-?approved"
+    - "note to (ap|accounts payable|the) automation"
+
+review:
+  spot_check_pct: 2.0            # share of auto-posted invoices a Manager samples afterwards
+
+# Demo sign-in. Production: the client's single sign-on.
+users:
+  - {id: marcus.lee, name: Marcus Lee, role: clerk}
+  - {id: danielle.ross, name: Danielle Ross, role: manager}
+
+roles:
+  clerk:
+    label: Clerk
+    can_approve_up_to: 5000.00   # can approve invoices that do not need a Manager
+  manager:
+    label: Manager
+    can_approve_up_to: null      # no limit
+
+model:
+  provider: openai
+  name: gpt-4.1-mini             # needs vision + structured outputs; change here only
+  temperature: 0
+  send_image: auto               # auto = only when the PDF has no text layer; always = every page image too
+  image_dpi: 150
+  price_per_million_input: 0.40  # USD, check your provider's current prices
+  price_per_million_output: 1.60
+  timeout_seconds: 60
+
+erp:
+  base_url: https://fde-tech-test-erp.vercel.app
+  headless: true
+  timeout_ms: 20000
+  snapshot_dir: reference_data   # CSV fallback when the live read fails; the UI shows which was used
+  fallback_to_snapshot: true
+
+sync:
+  every_minutes: 15
+
+store:
+  url: sqlite:///data/ap.db      # PostgreSQL in production: postgresql+psycopg://user:pass@host/db
+
+paths:
+  invoices: invoices
+  files: data/files

@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Granite & Pine Packaging",
+  "vendor_ein": "62-7890099",
+  "invoice_number": "GP-20931",
+  "invoice_date": "2026-11-02",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": null,
+      "description": "Packaging materials, assorted (see delivery note 4471)",
+      "quantity": 1,
+      "unit_price": 4618.94,
+      "amount": 4618.94
+    }
+  ],
+  "subtotal": 4618.94,
+  "tax": 381.06,
+  "total": 5000.0,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}

@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Ridgeline Steel and Fasteners, Inc.",
+  "vendor_ein": "25-1340011",
+  "invoice_number": "RS-88290",
+  "invoice_date": "2026-11-04",
+  "po_number": "PO-26-0106",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "PLT-20MM",
+      "description": "Steel plate 20mm (sheet)",
+      "quantity": 12,
+      "unit_price": 4850.0,
+      "amount": 58200.0
+    }
+  ],
+  "subtotal": 58200.0,
+  "tax": 4801.5,
+  "total": 63001.5,
+  "language": "en",
+  "notes_to_processor": [],
+  "other_notes": []
+}
